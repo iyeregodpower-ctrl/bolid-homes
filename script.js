@@ -1,10 +1,24 @@
 document.addEventListener("DOMContentLoaded", () => {
+    
     // 1. MOBILE MENU
     const mobileMenu = document.getElementById('mobile-menu');
     const navLinks = document.getElementById('nav-links');
+    
+    // Grab all the anchor tags inside the navigation links
+    const navItems = document.querySelectorAll('.nav-links li a');
+
+    // Toggle menu when clicking the hamburger icon
     mobileMenu.addEventListener('click', () => {
         navLinks.classList.toggle('active');
         mobileMenu.classList.toggle('is-active');
+    });
+
+    // THE FIX: Loop through each link and close the menu when clicked
+    navItems.forEach(item => {
+        item.addEventListener('click', () => {
+            navLinks.classList.remove('active');
+            mobileMenu.classList.remove('is-active');
+        });
     });
 
     // 2. SCROLL EFFECTS

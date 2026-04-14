@@ -117,14 +117,12 @@ body {
     transition: 0.3s; 
 }
 
-/* --- 4. HERO SECTION (TOP LANDING AREA) --- */
+/* --- 3. CINEMATIC HERO --- */
 .hero { 
-    height: 100vh; /* Takes up 100% of the screen height */
-    background: url('https://images.unsplash.com/photo-1613490908592-fd5e48f43fb7?w=1600&q=80') center/cover; 
-    display: flex; 
-    align-items: center; 
-    justify-content: center; 
-    text-align: center; 
+    height: 100vh; 
+    /* Using a stunning, high-quality architectural background */
+    background: url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1920&q=80') center/cover; 
+    display: flex; align-items: center; justify-content: center; text-align: center; 
 }
 
 /* Darkens the background image so the white text is readable */
