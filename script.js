@@ -1,10 +1,18 @@
 document.addEventListener("DOMContentLoaded", () => {
     
+    // 0. PRELOADER LOGIC
+    // Listens for the entire page (images, CSS) to finish loading
+    window.addEventListener('load', () => {
+        const preloader = document.getElementById('preloader');
+        // Add a slight delay so the animation can be appreciated before fading
+        setTimeout(() => {
+            preloader.classList.add('loaded');
+        }, 1200); 
+    });
+
     // 1. MOBILE MENU
     const mobileMenu = document.getElementById('mobile-menu');
     const navLinks = document.getElementById('nav-links');
-    
-    // Grab all the anchor tags inside the navigation links
     const navItems = document.querySelectorAll('.nav-links li a');
 
     // Toggle menu when clicking the hamburger icon
@@ -13,7 +21,7 @@ document.addEventListener("DOMContentLoaded", () => {
         mobileMenu.classList.toggle('is-active');
     });
 
-    // THE FIX: Loop through each link and close the menu when clicked
+    // Loop through each link and close the menu when clicked
     navItems.forEach(item => {
         item.addEventListener('click', () => {
             navLinks.classList.remove('active');
